@@ -1,18 +1,28 @@
 # Mettle Forge Lab
 
+Mettle Forge Lab is Porter Winston's workshop for building and inspecting work with AI. Here you can read the instructions behind a Lens, run a text-processing example, or trace a published work to its source.
+
+## Visit the workshop
+
+- [Mettle Forge Lab](https://mettleforgelab.com/) — try a tool, read a book, or bring a project to the workshop.
+- [Living Atlas](https://mettleforgelab.com/living-atlas/) — choose a place on the map and trace its connections to pages, files, and references outside the Lab.
+- [GitHub Companion](https://mettleforgelab.com/companions/read/github/) — read the guide to these repositories or save it for your own chatbot.
+
+## Inspect a source
+
+- [The five Lenses](https://github.com/MettleForgeLab/mfl-lenses) is the maintained collection of instructions. [The book's source snapshots](https://github.com/MettleForgeLab/bht-open-materials) preserve the editions associated with *Now You Can Do Big Hard Things*.
+- [Companion Method v1.0.0](https://github.com/MettleForgeLab/mfl-companion-method/releases/tag/v1.0.0) includes the three-part presentation method and a worked example.
+- [Beehive Alpha 1](https://github.com/MettleForgeLab/beehive/releases/tag/beehive-alpha1-007) includes the workshop source, the bee-informed prototype, and a starter for building your own perspective.
+
+## The Stack
+
 **Layered architectures for governable language systems.**
 
 Mettle Forge Lab develops systems where constitutional constraints, switching logic, scalar regulation, runtime packaging, and deterministic tooling are separated by design.
 
 The emphasis is **structural clarity over feature accumulation**.
 
----
-
-## A workshop publishing versioned architectural artifacts in public.
-
----
-
-## The Stack
+The [bounded AI stack architecture](https://github.com/MettleForgeLab/bounded-ai-stack-architecture) describes the design. For implementation and test evidence, follow the individual components.
 
 ```text
 ForgeEcosystem
@@ -79,11 +89,13 @@ Defines canonical artifact execution, toolchain constraint enforcement, fail-clo
 
 ---
 
-### DataDiddler  
-**Deterministic semantic tooling layer**
+### DataDiddler
 
-Provides deterministic inspection and semantic structuring of artifacts.  
-Independent of governance and switching layers.
+The [eight-stage runtime](https://github.com/MettleForgeLab/text-to-artifact-runtime) ran on the public invoice and meeting fixtures. It recorded source hashes and text anchors, applied rule-based triage, and produced a schema-checked dataset and a status record for each stage. The bundled tagger writes empty entity, event, claim, and edge files.
+
+The [six-stage kernel](https://github.com/MettleForgeLab/text-pipeline-orchestrator) orchestrates tools supplied in a mapping. The [standalone separator example](https://github.com/MettleForgeLab/pipeline-separator-contract-reference) checks for two input files and writes a status row. It uses a different command-line interface from the kernel's mapped separator.
+
+DataDiddler operates independently of the governance and switching layers.
 
 ---
 
